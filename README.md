@@ -10,7 +10,7 @@ A fully responsive, animated personal portfolio website showcasing my projects, 
 |---|---|
 | Frontend | React 18, Vite, Tailwind CSS |
 | Animations | Framer Motion, react-scroll-parallax |
-| Icons | react-icons |
+| Icons | react-icons, Emojis |
 | Fonts | Google Fonts (Inter + Sora) |
 | Deployment | Vercel |
 
