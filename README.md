@@ -3,7 +3,7 @@
 A fully responsive, animated personal portfolio website showcasing my projects, skills, and experience in Data Engineering, Data Analytics, and the Microsoft Power Platform.
 
 ## 🔗 Live Site
-[neerajapalla.vercel.app](https://neerajapalla.vercel.app)
+[portfolio-rho-one-78.vercel.app](https://portfolio-rho-one-78.vercel.app)
 
 ## 🛠️ Tech Stack
 | Layer | Tools |
@@ -66,6 +66,4 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ```bash
 npm run build
 npm run preview
-```
-
 ```
